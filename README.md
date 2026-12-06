@@ -16,8 +16,23 @@ A Claude skill that rewrites or drafts text so it reads like a person wrote it. 
 
 ## Install
 
-1. Copy `SKILL.md` into a folder named `k-human` inside your Claude skills directory, or upload it as a skill in Claude settings.
-2. Start a chat and type `/k-human` followed by your text, or paste text and say "humanize this".
+**Fastest: download the ready-made zip.**
+1. Download [dist/k-human.zip](https://github.com/kapilkn/k-human/raw/main/dist/k-human.zip). It holds a `k-human` folder with `SKILL.md` inside.
+2. In Claude, open Settings, find the Skills section (it may sit under Customize or Capabilities), choose to add or upload a skill, and select the zip.
+3. Switch the skill on. Your plan or organisation settings may limit skill uploads.
+
+**Claude Code (terminal or desktop):**
+```
+mkdir -p ~/.claude/skills/k-human
+curl -L https://raw.githubusercontent.com/kapilkn/k-human/main/SKILL.md -o ~/.claude/skills/k-human/SKILL.md
+```
+Restart Claude Code.
+
+**Manual:** copy `SKILL.md` into a folder named `k-human` in your Claude skills directory.
+
+Menu names in the app change between versions. Then start a chat and type `/k-human` followed by your text, or paste text and say "humanize this".
+
+**Test it:** send `/k-human --detect` and a paragraph of your own writing. You should get a pattern list and a score back.
 
 ## Quick start
 
