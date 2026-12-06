@@ -9,6 +9,14 @@
   "homepage": "https://github.com/kapilkn/k-human",
   "repository": "https://github.com/kapilkn/k-human",
   "license": "MIT",
-  "keywords": ["writing", "humanizer", "editing", "academic", "ai-detection"],
-  "skills": ["./SKILL.md"]
+  "keywords": [
+    "writing",
+    "humanizer",
+    "editing",
+    "academic",
+    "ai-detection"
+  ],
+  "skills": [
+    "."
+  ]
 }
