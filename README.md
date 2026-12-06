@@ -65,6 +65,16 @@ Announce that our app now supports dark mode.
 
 Full detail is in [USAGE.md](USAGE.md).
 
+## Special findings
+
+Findings from real use, kept here because they are not obvious from the skill alone.
+
+- **A self-estimate can be far off.** On a formal academic chapter, the model's own estimate was "lightly AI-touched". A real detector (Turnitin) then flagged 75% of the text. Formal prose, once edited by the model, should get the full structural pass, not a light one.
+- **Surface edits did not move the detector much.** Swapping banned words and cutting one roadmap paragraph left most flagged sentences as they were. The flagged text shared one skeleton across paragraphs: topic sentence, definition, parallel clauses, balanced closer. Only a paragraph-level rewrite (section G, item 41) changed that.
+- **Check the numbers after a rewrite.** Comparing the set of four-digit years between the original and the draft caught nothing lost in a 55-paragraph rewrite, and is a cheap check to keep.
+- **Word files need care.** Replacing a paragraph's text through its first run wipes bold and italic formatting inside that paragraph, for example "Proposition 1" labels. Skip those paragraphs or edit them run by run.
+- **Detector results are not proof either way.** A lower score after a rewrite does not prove human authorship, and a high score does not prove machine authorship. Use the report as a prompt to look again, not as a verdict.
+
 ## Author
 
 Created by Dr. Kapil Kumar Nagwanshi ([kapilkn](https://github.com/kapilkn)). The idea of one merged skill, the name k-human, the flag set and the choice of what to keep from each source are the author's. The text was drafted with help from Claude.

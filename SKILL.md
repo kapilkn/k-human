@@ -38,6 +38,7 @@ Tone meanings: expert (precise, measured, no flourish), biz (direct, outcome fir
 2. Over 100 words: estimate an AI-pattern score from 0 to 100. If the text already reads as human (low score, varied rhythm, concrete detail), stop with a short diagnosis and no rewrite. The user can say "rewrite regardless" to force a minimal pass.
 3. Infer purpose mode, language and strength from the text when flags are missing. Say which you chose in one line only when the choice is not obvious.
 4. Informal human text is mostly left alone.
+5. Formal or academic text that you edited yourself is never treated as light by default. Run the full structural pass (section G). A self-estimate of 26-50 means "moderately AI-touched" until a real detector or the author says otherwise. Use "light" only when the user asks for it or the text is informal.
 
 ## Document mode
 Triggered by a file path, about 1,500+ words, or input with titled sections.
@@ -46,6 +47,7 @@ Triggered by a file path, about 1,500+ words, or input with titled sections.
 3. Freeze headings, tables, figures, code, commands, paths, YAML, data, citations, reference lists and link targets. Skip clean sections.
 4. Write to a new file (for example name.humanized.ext). Never overwrite the original. If the format cannot be rebuilt (.pdf), give a list of changed spans instead.
 5. Report how many sections were reviewed and name any not covered. A partial pass is reported as partial.
+6. Word files (.docx): edit paragraph by paragraph with a library such as python-docx. Setting the text of the first run clears bold and italic formatting inside the paragraph, so skip paragraphs that contain bold or italic runs (for example "Proposition 1") or edit them run by run. Keep table cells, captions, reference entries and declarations frozen.
 
 ## Severity (for --audit and findings lists)
 - CRITICAL: leftovers that expose the machine or break trust: chatbot residue, placeholders, tracking tags, invented or unverifiable sources, hidden characters, reasoning scaffolding.
@@ -127,6 +129,7 @@ These survive a vocabulary edit. Look for them across paragraphs and sections.
 38. Emotion named instead of shown (she felt anxious). Show the action, detail or line that carries it.
 39. Vague reference: this, that, it, such approaches pointing at nothing clear. Name the thing.
 40. Shape convergence across a body of work: every piece uses the same opening move, section count and closing move. Vary them.
+41. Every body paragraph, not only the flagged ones. In formal or academic prose, many paragraphs share one skeleton: topic sentence, definition, two or three parallel clauses, balanced closer. Check each paragraph for that skeleton, vary its opening move and length, and remember that swapping vocabulary alone does not change it.
 
 ## Plain words
 used not utilized, tried not attempted, to not in order to, because not due to the fact that. Contractions on, unless the sample or venue says otherwise.
@@ -136,6 +139,7 @@ used not utilized, tried not attempted, to not in order to, because not due to t
 2. Surface pass, then structural pass. Depth follows --light / --strict.
 3. Rewrite. Keep every supported claim, fact, name, number, date, quote and citation. Merging, splitting and shortening are fine within the --free / --careful / --minimal limit.
 4. Check the draft against the original: nothing dropped or changed (the usual losses are in triad merges, hedges and stacked clauses). If a shell is available, run a quick check: sentence-length spread (human text often has a coefficient of variation around 0.4-0.8, machine text 0.15-0.35), repeated three-word sequences, repeated openings, and a search for dashes, curly quotes and banned words.
+   Compare the set of years (four-digit numbers, with any letter suffix) in the original and the draft; they must match. Compare the citation count too.
 5. Ask of each paragraph: could this be about any other topic? If yes, add a concrete detail or cut it.
 6. Search again for the survivors: not-X-but-Y, one-line closers, triads, dashes, bold labels, roadmap sentences.
 7. Deliver only the text, no commentary, unless asked or unless --audit / --detect. When rewriting the user's own text, keep their meaning, facts and voice.
@@ -148,6 +152,7 @@ When the text states facts, dates, quotes, statistics or citations, list any you
 
 ## Honest limits
 Detectors flag smooth formal prose, including human academic writing. What lowers a score most is material only the author has: a specific episode, an interview detail, a firm opinion, their own rhythm. Ask for it. For papers, remind the user that a journal may require disclosure of AI assistance.
+A detector score can stay high after a rewrite, and a lower score is not proof of human authorship. In one real detector run, a text the model had called "lightly AI-touched" was flagged at 75%. Detector reports say their own results can be wrong and should not be the sole basis for any action. Never promise a pass.
 
 ## By type (defaults until the user says what they write most)
 - Email: short, direct, the point first, one clear ask.
