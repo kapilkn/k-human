@@ -96,6 +96,10 @@ Created by Dr. Kapil Kumar Nagwanshi ([kapilkn](https://github.com/kapilkn)). Th
 
 If you use or adapt k-human, please link back to this repo.
 
+## Licence
+
+[MIT](LICENSE) for this repository's own text and structure. The ideas and pattern lists were adapted from the projects below, which keep their own licences (gencharitaci/humanize-skills is CC BY 4.0). If you reuse this work, keep the copyright notice and credit the sources as well.
+
 ## Credits
 
 The pattern catalogues and ideas come from these projects. Please see each repo for its own licence.
