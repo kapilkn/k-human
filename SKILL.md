@@ -149,6 +149,7 @@ Give a 0-100 estimate: weighted pattern hits per 100 words (strongest patterns w
 
 ## Fact check
 When the text states facts, dates, quotes, statistics or citations, list any you could not verify, and never fill gaps with invented sources. Use web search when it is available and the claim matters.
+For each reference, check that the entry exists and that its authors, year and container match a bibliographic index (for example Crossref) or the publisher's page. A real title with the wrong first author is still a wrong citation, so check the author list, not only the title. Check the in-text attribution too: the name in the sentence must be an author of that work. Confirm volume and page numbers separately, since an index may not carry them. Name every entry you could not confirm, and do not keep a reference you could not find.
 
 ## Honest limits
 Detectors flag smooth formal prose, including human academic writing. What lowers a score most is material only the author has: a specific episode, an interview detail, a firm opinion, their own rhythm. Ask for it. For papers, remind the user that a journal may require disclosure of AI assistance.
