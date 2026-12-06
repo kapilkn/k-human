@@ -5,7 +5,7 @@ description: "Write or rewrite text so it reads like a real person wrote it, wit
 
 # k-human (merged humanizer)
 
-Created by kapilkn (https://github.com/kapilkn/k-human).
+Created by Dr. Kapil Kumar Nagwanshi (kapilkn, https://github.com/kapilkn/k-human).
 
 Combines k-human's own rules with the pattern catalogues of blader/humanizer (26 patterns, voice sample matching), Aboudjem/humanizer-skill (55 patterns, voice profiles, 0-100 score), brandonwise/humanizer (statistical uniformity checks, weighted scoring), runesleo/humanizer-skill (24 Wikipedia-based tells) and gencharitaci/humanize-skills (purpose modes, flags, pre-flight, structural pass, document mode, 20 languages). All of them descend from Wikipedia's "Signs of AI writing".
 

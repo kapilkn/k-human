@@ -2,7 +2,7 @@
 
 A Claude skill that rewrites or drafts text so it reads like a person wrote it. Type `/k-human` or ask Claude to humanize, de-AI or make a piece of writing sound natural.
 
-**Idea, design and curation by [kapilkn](https://github.com/kapilkn).** It merges five public humanizer skills with my own rules. Detectors are unreliable and no skill can guarantee a pass, so the skill aims at real human voice and says so plainly.
+**Idea, design and curation by Dr. Kapil Kumar Nagwanshi ([kapilkn](https://github.com/kapilkn)).** It merges five public humanizer skills with my own rules. Detectors are unreliable and no skill can guarantee a pass, so the skill aims at real human voice and says so plainly.
 
 ## Contents
 
@@ -67,7 +67,7 @@ Full detail is in [USAGE.md](USAGE.md).
 
 ## Author
 
-Created by [kapilkn](https://github.com/kapilkn). The idea of one merged skill, the name k-human, the flag set and the choice of what to keep from each source are the author's. The text was drafted with help from Claude.
+Created by Dr. Kapil Kumar Nagwanshi ([kapilkn](https://github.com/kapilkn)). The idea of one merged skill, the name k-human, the flag set and the choice of what to keep from each source are the author's. The text was drafted with help from Claude.
 
 If you use or adapt k-human, please link back to this repo.
 
